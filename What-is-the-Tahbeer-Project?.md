@@ -6,6 +6,9 @@ mistakes are forbidden. Mistakes can be missing or replacement words, verses, or
 misreading Harkat or Tajweed. This project proposed a solution to recitation and learning
 
 
+This project aims to enhance the accuracy of Qur'an recitation and improve the learning experience for Muslims. By leveraging advanced technologies such as machine learning and natural language processing, the project provides a reliable tool to help users read the Holy Qur'an correctly. The ultimate goal is to make Qur'an recitation accessible and error-free, enabling users to effectively improve their recitation skills.
+
+
 
 # Detaild OverView 
 This project proposed a solution to recitation and learning 
