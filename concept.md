@@ -1,4 +1,4 @@
-# Summary ( ححذفها ما المفروض نكتبها لكن عشان نعرف الترتيب )
+# What is the Tahbeer Project?
 
 ***
 
