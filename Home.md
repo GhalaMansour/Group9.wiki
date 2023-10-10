@@ -1,2 +1,0 @@
-# Softweare Docoumntion تحبير   
-
