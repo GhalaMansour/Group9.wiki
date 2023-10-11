@@ -26,7 +26,13 @@ You want to recitation Suarh Al-Ikhlas:
 4. Look for the Surah on the index of Quraan
 5. Select suarh Al-Ikhlas.
 6. Select all of the Surah verses.
-![image](![]("C:\Users\S1346\Desktop\yara\photos\سورة الاخلاص.jpg"))
+
+
+<div>
+<img src="https://github.com/GhalaMansour/group/blob/main/%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AE%D9%84%D8%A7%D8%B5.jpg" width="250" height="250"/>
+</div>
+
+
 
 
 
