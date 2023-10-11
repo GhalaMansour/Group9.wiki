@@ -7,7 +7,7 @@ When using a Quranic text app or website, you may want to select a specific Sura
 Open the Quranic Tahbeer App
 
 ### Steps
-1. Enter the starting button
+1. On the Search screen, tap the starting button
 2. Choose one of the following options to select the Qiraa type
 3. choose either the memorization or recitation button.
 4.
