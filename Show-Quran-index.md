@@ -8,14 +8,16 @@ Open the Quranic Tahbeer App
 
 ### Steps
 1. On the main screen, tap the starting button.
-2. Choose a Quranic recitation style (Qiraa) from the available options.
-3. choose either the memorization or recitation button.
+2. Choose a specific Qira'ah from the available options, or Qira'at HAFS will be the default.
+3. Choose the type of learning you want by selecting either the memorization or recitation button.
 4. The Quran index will appear, displaying a list of Surahs from the Quran. You can scroll through the list to see different Surahs.
 5. To select a specific Surah, tap on its name or number in the index. This action will take you to a list of verses within that Surah.
 6. Select all the verses you need for your purpose, such as memorization or recitation.
 
+
 ### Result
-You will get the Surah verses displayed on the screen.
+Recitation, You will get the name of the Surah and their verses displayed on the screen.
+Memorization, only the name of the surah will be shown and the verse will be hidden.
 
 ### Example
 
