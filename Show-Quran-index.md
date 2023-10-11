@@ -15,7 +15,10 @@ Open the Quranic Tahbeer App
 6. Select all the verses you need for your purpose, such as memorization or recitation.
 
 ### Result
-You will got the
+You will get the Surah verses displayed on the screen.
+
+### Example
+
 
 
 
