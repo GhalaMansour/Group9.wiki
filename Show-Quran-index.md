@@ -14,10 +14,9 @@ Open the Quranic Tahbeer App
 5. To select a specific Surah, tap on its name or number in the index. This action will take you to a list of verses within that Surah.
 6. Select all the verses you need for your purpose, such as memorization or recitation.
 
-
 ### Result
-Recitation, You will get the name of the Surah and their verses displayed on the screen.
-Memorization, only the name of the surah will be shown and the verse will be hidden.
+* Recitation, You will get the name of the Surah and their verses displayed on the screen.
+* Memorization, only the name of the surah will be shown and the verse will be hidden.
 
 ### Example
 
