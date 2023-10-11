@@ -19,6 +19,15 @@ Open the Quranic Tahbeer App
 * Memorization, only the name of the surah will be shown and the verse will be hidden.
 
 ### Example
+You want to recitation Suarh Al-Ikhlas:
+1. Tap the start button.
+2. Choose Qira'at HAFS as Qira'ah type.
+3. Tap on the recitation button.
+4. Look for the Surah on the index of Quraan
+5. Select suarh Al-Ikhlas.
+6. Select all of the Surah verses.
+
+
 
 
 
