@@ -1,4 +1,12 @@
-# How to switch between reciters in listening mode?
+# FAQ
+
+***
+## What ML model/algorithms/techniques do you use?
+
+Our speech-to-text model is primarily based off of Nvidia's NeMo [CitriNet](https://arxiv.org/abs/2104.01721)
+However, it has been modified and improved to meet our use case.
+***
+## How to switch between reciters in listening mode?
 
 ***
 Tahbeer app has 5 different reciters to choose from. If you wish to change the reciter in listening mode, please follow the steps below: 
@@ -9,7 +17,7 @@ Tahbeer app has 5 different reciters to choose from. If you wish to change the r
 * Choose the reciter you want and tap on "Start" 
 
 ***
-# How to switch between Recitation and Listening Modes?
+## How to switch between Recitation and Listening Modes?
 
 ***
 1- Through the Application settings;
