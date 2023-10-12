@@ -31,6 +31,7 @@ You want to recitation Suarh Al-Ikhlas:
 
 
 
+## [Back](https://github.com/GhalaMansour/group/wiki/Software-Docoumntion)
 
 
 
