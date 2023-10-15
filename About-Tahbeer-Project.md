@@ -27,10 +27,17 @@ Overall, the application serves as a valuable tool to support users in reciting 
 
 # Example
 ***
+<div align="center">
+To get a better understanding of our app, check out our video guide.
+
+Enjoy a Visual Journey of Our App through This Video.
+
+</div>
+
 
 <div align="center">
-<a href="https://youtu.be/xMHstS_SHAU?si=zLlsvIkgNkh_dQeZ">
-<img src= "https://img.youtube.com/vi/zLlsvIkgNkh_dQeZ/0.jpg"
+<a href="https://www.youtube.com/watch?v=xMHstS_SHAU">
+<img src= "https://img.youtube.com/vi/xMHstS_SHAU/0.jpg"
 style="width:50%;">
 </a>
 </div>
