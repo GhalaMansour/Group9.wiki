@@ -11,4 +11,3 @@
 
 
 ***
-## [FAQ](https://github.com/GhalaMansour/group/wiki/FAQ)
