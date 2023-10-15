@@ -29,8 +29,8 @@ Overall, the application serves as a valuable tool to support users in reciting 
 ***
 
 <div align="center">
-<a href="https://www.canva.com/design/DAFw9pP2XcQ/dJww1N2xnqXEgnsstuXyYg/watch?utm_content=DAFw9pP2XcQ&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink">
-<img src= "https://www.canva.com/vi/DAFw9pP2XcQ&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink/0.jpg"
+<a href="https://youtu.be/xMHstS_SHAU?si=zLlsvIkgNkh_dQeZ">
+<img src= "https://img.youtube.com/vi/zLlsvIkgNkh_dQeZ/0.jpg"
 style="width:50%;">
 </a>
 </div>
