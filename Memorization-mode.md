@@ -2,7 +2,7 @@
 Whether you are a beginner or an advanced memorizer, the Tahbeer Quranic App is a valuable resource that supports and enhances your journey of Quranic memorization.
 
 ### Prerequisites
-choose memorization and select from seven different Qiraat styles.
+Choose memorization and select from seven different Qiraat styles.
 
 ### Steps
 
