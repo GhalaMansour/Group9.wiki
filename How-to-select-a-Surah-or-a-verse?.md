@@ -15,8 +15,8 @@ Open the Quranic Tahbeer App
 6. Select all the verses you need for your purpose, such as memorization or recitation.
 
 ### Result
-* Recitation, You will get the name of the Surah and their verses displayed on the screen.
 * Memorization, only the name of the surah will be shown and the verse will be hidden.
+* Recitation, You will get the name of the Surah and their verses displayed on the screen.
 
 ### Example
 You want to recitation Suarh Al-Ikhlas:
