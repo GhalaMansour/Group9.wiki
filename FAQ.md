@@ -1,11 +1,10 @@
-# FAQ
-
-***
 ## What ML model/algorithms/techniques do you use?
 
-Our speech-to-text model is primarily based off of Nvidia's NeMo [CitriNet](https://arxiv.org/abs/2104.01721)
-However, it has been modified and improved to meet our use case.
-***
+Our speech-to-text model is primarily based on converting Arabic text using the Google API to recognize the text's character. It has been modified and improved to meet our specific use case.
+
+The dataset was collected utilizing Google forms and Qur’anic audio websites and then labeled manually. A set of machine learning algorithms have been tried and tested. The result showed that Random Forest achieved the highest accuracy with 100%, and the testing results of the Qur'an using the Tahbeer system are very encouraging.
+
+
 ## How to switch between reciters in listening mode?
 
 ***
