@@ -15,8 +15,11 @@ To get started, choose the memorization option and select from seven different Q
 3. You can press the verse number to view the explanation of the mistake
 
 ### Result
-You will get the name of the Surah and their verses displayed on the screen, The accuracy of the recitation will be indicated by coloring the verses green. Additionally, verses will be colored differently based on the type of mistake.
+Only the name of the Surah will be shown, and the verse will be hidden. The accuracy of the recitation will be indicated by coloring the verses green. Additionally, verses will be colored differently based on the type of mistake.
 
+<div>
+<img src="https://github.com/GhalaMansour/group/blob/main/Memorization%20error.jpg" width="210" height="297"/>
+</div>
 
 ### Example
 [Back](https://github.com/GhalaMansour/group/wiki/Getting-started-with-Tahbeer-App)
