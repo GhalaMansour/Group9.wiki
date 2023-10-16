@@ -1,14 +1,10 @@
-# Softweare Docoumntion _Tahbber_
-
-***
-
-## [About our software](https://github.com/GhalaMansour/group/wiki/About-Tahbeer )
-
-***
+#  _Tahbber_
 
 
-***
+## [About Tahbeer](https://github.com/GhalaMansour/group/wiki/About-Tahbeer )
 
 
-***
+## [Getting Started with the Tahbeer](https://github.com/GhalaMansour/group/wiki/how-can-i-use-this-app%3F)
+
+
 ## [For more informations](https://github.com/GhalaMansour/group/wiki/For-more-informations)
