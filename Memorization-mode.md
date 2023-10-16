@@ -5,7 +5,14 @@ Whether you are a beginner or an advanced memorizer, the Tahbeer Quranic App is 
 To get started, choose the memorization option and select from seven different Qiraat styles.
 
 ### Steps
+1. To begin reciting and recording your voice, simply tap on the microphone icon.
+2. After your recitation, the verse itself, which was initially hidden, will appear in grey.  
+* If the verse is recited correctly, it will be colored green.
+* If there is an error in the recitation, the mistake will be highlighted in the following colors, based on the type of mistake:
+    * Harakat mistakes will be colored red.
+    * Tajweed mistakes will be colored yellow, accompanied by an explanation of the mistake.
 
+3. You can press the verse number to view the explanation of the mistake
 
 ### Result
 
