@@ -6,7 +6,7 @@ To get started, choose the recitation mode and select from seven different Qiraa
 
 ### Steps
 1. To begin reciting and recording your voice, simply tap on the microphone icon. 
-2. Your voice will be received and processed by machine learning models to analyze and evaluate the accuracy of your recitation.
+2. After your recitation, the verses will be analyzed and evaluated to assess the accuracy of your recitation
 * If the verse is recited correctly, it will be colored green.
 * If there is an error in the recitation, the mistake will be highlighted in the following colors, based on the type of mistake:
    * Harakat mistakes will be colored red.
