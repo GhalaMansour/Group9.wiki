@@ -2,7 +2,11 @@
 
 Our speech-to-text model is primarily based on converting Arabic text using the Google API to recognize the text's character. It has been modified and improved to meet our specific use case.
 
-The dataset was collected utilizing Google forms and Qur’anic audio websites and then labeled manually. A set of machine learning algorithms have been tried and tested. The result showed that Random Forest achieved the highest accuracy with 100%, and the testing results of the Qur'an using the Tahbeer system are very encouraging.
+The dataset was collected utilizing Google Forms and Qur’anic audio websites and then labeled manually. A set of machine learning algorithms has been tried and tested. 
+
+There were two types of mistakes covered in this project:
+1. the Harakat, and Tajweed rules were covered by machine learning (ML). 
+2. Second type, forgetting a word, replacing (word, word), forgetting (verse), and replacing (verse, verse) were covered using natural language processing (NLP).
 
 
 ## How to switch between reciters in listening mode?
