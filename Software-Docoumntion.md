@@ -1,8 +1,8 @@
-# Softweare Docoumntion _تحبير_
+# Softweare Docoumntion _Tahbber_
 
 ***
 
-## [About our software](https://github.com/GhalaMansour/group/wiki/About-Tahbeer-Project )
+## [About our software](https://github.com/GhalaMansour/group/wiki/About-Tahbeer )
 
 ***
 
