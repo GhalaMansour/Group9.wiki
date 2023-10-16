@@ -1,5 +1,6 @@
 ### Summary
-This application enables you to learn and practice the recitation of the Quran. Additionally, it allows you to begin reading the Quran and tracks your recitation to assess its accuracy.
+This app helps you learn and practice reciting the Quran. It also lets you start reading the Quran and keeps track of your recitation to check how accurate it is.
+
 
 ### Prerequisites
 Users can choose between recitation or memorization and select from seven different Qiraat styles.
