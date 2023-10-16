@@ -1,1 +1,1 @@
- [memorization](https://github.com/GhalaMansour/group/wiki/How-our-software-detect-errors-in-the-memorization-case)
+*
