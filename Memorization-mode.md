@@ -1,5 +1,5 @@
 ### Summary
-This application enables you to learn and practice the recitation of the Quran. Additionally, it allows you to begin reading the Quran and tracks your recitation to assess its accuracy.
+Whether you are a beginner or an advanced memorizer, the Tahbeer Quranic App is a valuable resource that supports and enhances your journey of Quranic memorization.
 
 ### Prerequisites
 Users can choose between recitation or memorization and select from seven different Qiraat styles.
