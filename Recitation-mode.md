@@ -18,6 +18,10 @@ Choose recitation mode and select from seven different Qiraat styles.
 ### Result
  The natural roll processors receive the voice of the user and start a comparison between the user's voice and the correct verses (saved in the application) to know the replacement (word, verse), and missing (word, verse).
 
+<div>
+<img src="https://github.com/GhalaMansour/group/blob/main/recitation%20error.jpg" width="210" height="297"/>
+</div>
+
 ### Example
 
 
