@@ -3,7 +3,7 @@ This app helps you learn and practice reciting the Quran. It also lets you start
 
 
 ### Prerequisites
-Choose recitation or and select from seven different Qiraat styles.
+Choose recitation and select from seven different Qiraat styles.
 
 ### Steps
 1. user's voice and sending them to the machine learning component and natural language processors component. 
