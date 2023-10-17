@@ -14,4 +14,4 @@ Harakat (pronunciation) mistakes: Red color , Tajweed mistakes: Yellow color wit
 
 
 ***
-## [Back](https://github.com/GhalaMansour/group/wiki/Software-Docoumntion)
+## [Back](https://github.com/GhalaMansour/group/wiki#tahbber--)
