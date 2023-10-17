@@ -26,7 +26,7 @@ You want to recitation Suarh Al-Ikhlas:
 </div>
 
 
-## [Back](https://github.com/GhalaMansour/group/wiki/Software-Docoumntion)
+## [Back](https://github.com/GhalaMansour/group/wiki#tahbber--)
 
 
 
