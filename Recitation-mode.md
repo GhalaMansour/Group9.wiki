@@ -17,11 +17,10 @@ To get started, choose the recitation mode and select from seven different Qiraa
 ### Result
 You will get the name of the Surah and their verses displayed on the screen, The accuracy of the recitation will be indicated by coloring the verses green. Additionally, verses will be colored differently based on the type of mistake.
 
-<div>
-<img src="https://github.com/GhalaMansour/group/blob/main/recitation%20error.jpg" width="210" height="297"/>
-</div>
 
 ### Example
+You want to apply Recitation mode:
+
 </div>
 <div align="left">
 <a href="https://www.youtube.com/watch?v=YD0uY39Tjec">
@@ -30,6 +29,5 @@ style="width:50%;">
    </a>
 </div>
 
-You want to apply Recitation mode:
 
 [Back](https://github.com/GhalaMansour/group/wiki/Getting-started-with-Tahbeer-App)
