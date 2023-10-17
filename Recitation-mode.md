@@ -22,6 +22,12 @@ You will get the name of the Surah and their verses displayed on the screen, The
 </div>
 
 ### Example
-
+</div>
+<div align="left">
+<a href="https://www.youtube.com/watch?v=YD0uY39Tjec">
+<img src= "https://img.youtube.com/vi/YD0uY39Tjec/0.jpg"
+style="width:50%;">
+</a>
+</div>
 
 [Back](https://github.com/GhalaMansour/group/wiki/Getting-started-with-Tahbeer-App)
