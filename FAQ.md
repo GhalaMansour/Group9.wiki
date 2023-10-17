@@ -1,10 +1,10 @@
-* What is the purpose of the Tahbeer software?
+## What is the purpose of the Tahbeer software?
    - The Tahbeer software is designed to assist users in reciting and learning the Holy Qur'an accurately and efficiently through the use of machine learning and natural language processing techniques.
 
-* How accurate is the Tahbeer software in detecting recitation errors?
+## How accurate is the Tahbeer software in detecting recitation errors?
    - The Tahbeer software has achieved high accuracy, with the Random Forest algorithm reaching 100% accuracy in detecting recitation errors during testing.
 
-*  Does the Tahbeer software provide explanations for recitation mistakes?
+##  Does the Tahbeer software provide explanations for recitation mistakes?
    - Yes, the Tahbeer software provides explanations for recitation mistakes. It highlights errors in different colors, such as red for Harakat mistakes and yellow for Tajweed mistakes, and allows users to access detailed explanations for each mistake.
  
 ## What ML model/algorithms/techniques do you use?
