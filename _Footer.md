@@ -2,7 +2,7 @@
 TAHBEER
 
 - [FAQs](https://github.com/GhalaMansour/group/wiki/FAQ#faq)
-- [Email us](mailto:s444007247@st.uqu.edu.sa)
+- [Contact us](mailto:s444007247@st.uqu.edu.sa)
 
 
 
