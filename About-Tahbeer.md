@@ -15,7 +15,6 @@ The project is an application designed to assist users in reciting and learning 
 - Provides an interface with the index of Surahs and verses of the Holy Qur'an.
 - Detects errors in the user's recitation and highlights them using color coding.
 - Offers mistake explanations and allows users to view explanations for specific mistakes.
-- Includes features for progress tracking.
 
 **What the application is not:**
 
