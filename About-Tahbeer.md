@@ -3,7 +3,7 @@
 ***
 The Tahbeer Project aims to enhance the accuracy of Qur'an recitation and improve the learning experience for Muslims. It uses advanced technologies like machine learning and natural language processing to provide a reliable tool that helps users read the Holy Qur'an correctly. The project's ultimate goal is to make Qur'an recitation easy and error-free, helping users improve their recitation skills effectively.
 
-# Detaild Overview 
+# Detailed Overview 
 ***
 The project is an application designed to assist users in reciting and learning the Holy Qur'an accurately. Here's an overview of what the application is and what it is not:
 
@@ -25,20 +25,10 @@ The project is an application designed to assist users in reciting and learning 
 Overall, the application serves as a valuable tool to support users in reciting and learning the Holy Qur'an accurately, but it should be complemented with traditional learning methods and guidance from knowledgeable individuals.
 
 # Example
-***
-<div align="center">
-To get a better understanding of our app, check out our video guide.
+---
 
-Enjoy a Visual Journey of Our App through This Video.
+**Enjoy a Visual Journey of Our App through This Video:**
 
-</div>
-
-
-<div align="center">
-<a href="https://www.youtube.com/watch?v=xMHstS_SHAU">
-<img src= "https://img.youtube.com/vi/xMHstS_SHAU/0.jpg"
-style="width:50%;">
-</a>
-</div>
+[![Video Guide](https://img.youtube.com/vi/xMHstS_SHAU/0.jpg)](https://www.youtube.com/watch?v=xMHstS_SHAU)
 
 ## [Back](https://github.com/GhalaMansour/group/wiki#tahbber--)
