@@ -4,9 +4,21 @@ The activity diagram in the Tahbeer software documentation provides a visual rep
 
 ## Detailed Explanation:
 The activity diagram outlines the sequence of activities in the Tahbeer software. Here's a step-by-step explanation of the activities depicted in the diagram:
-<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041225.png" width="33%" />
+
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041051.png" width="33%" />
+
+* "Check input":
+
+In this step, you are verifying whether there is any input to process.
+"If there is input":
+
+If there is input available, you move forward to perform a specific action, which is "Extract the noise from the voice."
+"If the input is empty":
+
+If the input is determined to be empty, you take an alternative action by displaying an error message that says "Re-read." This instructs the user or system to reread or provide input again.
+In summary, this flowchart represents a sequence of steps for checking input. If there is input, it proceeds to extract noise from the voice. If the input is empty, it prompts the user to re-read or re-enter the input data.
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041235.png" width="30%" />
+<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041225.png" width="33%" />
 
 1. User enters the application.
 1. The welcome page is displayed, containing the application logo and a verse emphasizing the importance of reading the Qur'an correctly.
