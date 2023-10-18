@@ -15,7 +15,7 @@ To get started, choose the recitation mode and select from seven different Qiraa
 3. You can press the verse number to view the explanation of the mistake
 
 ### Result
-You will get the name of the Surah and their verses displayed on the screen, The accuracy of the recitation will be indicated by coloring the verses green. Additionally, verses will be colored differently based on the type of mistake.
+You will get the name of the Surah and their verses displayed on the screen, and the accuracy of the recitation will be indicated by coloring the verses green. Additionally, verses will be colored differently based on the type of mistake.
 
 
 ### Example
