@@ -3,14 +3,14 @@
 
 
 
-## [About Tahbeer](https://github.com/GhalaMansour/group/wiki/About-Tahbeer )
+* ## [About Tahbeer](https://github.com/GhalaMansour/group/wiki/About-Tahbeer )
 
 
-## [Getting Started with Tahbeer app](https://github.com/GhalaMansour/group/wiki/Getting-started-with-Tahbeer-App) 
+* ## [Getting Started with Tahbeer app](https://github.com/GhalaMansour/group/wiki/Getting-started-with-Tahbeer-App) 
 
 
-## [Explain how the program working](https://github.com/GhalaMansour/group/wiki/Explain-how-the-program-working)
+* ## [Explain how the program working](https://github.com/GhalaMansour/group/wiki/Explain-how-the-program-working)
 
-## [For more informations](https://github.com/GhalaMansour/group/wiki/For-more-informations)
+* ## [For more informations](https://github.com/GhalaMansour/group/wiki/For-more-informations)
 
 
