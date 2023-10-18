@@ -7,16 +7,19 @@ The activity diagram outlines the sequence of activities in the Tahbeer software
 
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041051.png" width="33%" />
 
-* "Check input":
+1.  "Check input":
 
-In this step, you are verifying whether there is any input to process.
-"If there is input":
+* In this step, you are verifying whether there is any input to process.
+2. "If there is input":
 
-If there is input available, you move forward to perform a specific action, which is "Extract the noise from the voice."
-"If the input is empty":
+* If there is input available, you move forward to perform a specific action, which is "Extract the noise from the voice."
+3. "If the input is empty":
 
-If the input is determined to be empty, you take an alternative action by displaying an error message that says "Re-read." This instructs the user or system to reread or provide input again.
-In summary, this flowchart represents a sequence of steps for checking input. If there is input, it proceeds to extract noise from the voice. If the input is empty, it prompts the user to re-read or re-enter the input data.
+* If the input is determined to be empty, you take an alternative action by displaying an error message that says "Re-read." This instructs the user or system to reread or provide input again.
+ 
+ In summary, this flowchart represents a sequence of steps for checking input. If there is input, it proceeds to extract noise from the voice. If the input is empty, it prompts the user to re-read or re-enter the input data.
+
+
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041235.png" width="30%" />
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041225.png" width="33%" />
 
