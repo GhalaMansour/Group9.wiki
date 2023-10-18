@@ -18,7 +18,7 @@ The activity diagram outlines the sequence of activities in the Tahbeer software
 1. Depending on the user's choice (recitation or memorization), the system displays the Surah name and either shows or hides the verse text.
 1. The user starts reciting or memorizing the verse.
 1. The system detects and highlights any mistakes made by the user, such as errors in Harakat or Tajweed.
-1. If a mistake is detected, the system provides an explanation of the mistake and its type.
+1. If a mistake is detected, the system explains the mistake and its type.
 1. The user can review the explanation by selecting the corresponding verse number.
 
 ## Conclusion:
