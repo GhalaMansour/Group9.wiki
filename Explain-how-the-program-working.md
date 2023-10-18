@@ -4,6 +4,9 @@ The activity diagram in the Tahbeer software documentation provides a visual rep
 
 ## Detailed Explanation:
 The activity diagram outlines the sequence of activities in the Tahbeer software. Here's a step-by-step explanation of the activities depicted in the diagram:
+<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041225.png" width="33%" />
+<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041051.png" width="33%" />
+<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041235.png" width="30%" />
 
 1. User enters the application.
 1. The welcome page is displayed, containing the application logo and a verse emphasizing the importance of reading the Qur'an correctly.
