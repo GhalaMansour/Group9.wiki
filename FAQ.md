@@ -5,7 +5,7 @@
    - The Tahbeer software has achieved high accuracy, with the Random Forest algorithm reaching 100% accuracy in detecting recitation errors during testing.
 
 ##  Does the Tahbeer software provide explanations for recitation mistakes?
-   - Yes, the Tahbeer software provides explanations for recitation mistakes. It highlights errors in different colors, such as red for Harakat mistakes and yellow for Tajweed mistakes, and allows users to access detailed explanations for each mistake.
+   - Yes, the Tahbeer software provides explanations for recitation mistakes. It highlights errors in different colors, such as red for Harakat mistakes and yellow for Tajweed mistakes. It allows users to access detailed explanations for each mistake by pressing the verse number.
  
 ## What ML model/algorithms/techniques do you use?
 
@@ -15,7 +15,7 @@ The dataset was collected utilizing Google Forms and Qur’anic audio websites a
 
 There were two types of mistakes covered in this project:
 1. the Harakat, and Tajweed rules were covered by machine learning (ML). 
-2. Second type, forgetting a word, replacing (word, word), forgetting (verse), and replacing (verse, verse) were covered using natural language processing (NLP).
+2. Second type, forgetting a word, replacing (word, word), forgetting (verse), and replacing (verse, verse) was covered using natural language processing (NLP).
 
 
 
