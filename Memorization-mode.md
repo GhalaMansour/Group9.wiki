@@ -24,8 +24,8 @@ Only the name of the Surah will be shown, and the verse will be hidden. The accu
 ### Example
 </div>
 <div align="left">
-<a href="https://www.youtube.com/watch?v=d9beiGg1V9M">
-<img src= "https://img.youtube.com/vi/d9beiGg1V9M/0.jpg"
+<a href="https://youtu.be/KHHjnx4CzN0">
+<img src= "https://img.youtube.com/vi/KHHjnx4CzN0/0.jpg"
 style="width:50%;">
    </a>
 </div>
