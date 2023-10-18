@@ -19,9 +19,33 @@ The activity diagram outlines the sequence of activities in the Tahbeer software
  
  In summary, this flowchart represents a sequence of steps for checking input. If there is input, it proceeds to extract noise from the voice. If the input is empty, it prompts the user to re-read or re-enter the input data.
 
+ <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041225.png" width="33%" />
+
+This flowchart outlines a process for analyzing and processing user voice input. Here's a breakdown of the points in the flowchart:
+
+1. "Analysis the voice":
+
+* In this step, the user's voice input is analyzed or processed in some way.
+2. "Take user’s voice, convert it to text":
+
+ The user's voice is transcribed or converted into text using a speech-to-text conversion process. This step allows for the voice data to be represented as text for further analysis.
+3. "Take user’s voice and classify it":
+
+* The voice data, which is already transcribed into text, is subjected to a classification process. This step categorizes or labels the content based on its characteristics or context.
+4. "Compare the text with text in the database":
+
+* The text resulting from the user's voice input is compared with text data stored in a database. This could be for the purpose of matching, searching, or finding relevant information.
+
+In summary, this flowchart represents a sequence of steps for analyzing and processing user voice input. It converts the voice to text, classifies the content, and then compares it with text data in a database, possibly for information retrieval or matching purposes.
+
+
+
+
+
+
+Regenerate
 
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041235.png" width="30%" />
-<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041225.png" width="33%" />
 
 1. User enters the application.
 1. The welcome page is displayed, containing the application logo and a verse emphasizing the importance of reading the Qur'an correctly.
