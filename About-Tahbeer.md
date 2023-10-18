@@ -1,6 +1,6 @@
 # What is the Tahbeer Project?
 
-***
+*****
 The Tahbeer Project aims to enhance the accuracy of Qur'an recitation and improve the learning experience for Muslims. It uses advanced technologies like machine learning and natural language processing to provide a reliable tool that helps users read the Holy Qur'an correctly. The project's ultimate goal is to make Qur'an recitation easy and error-free, helping users improve their recitation skills effectively.
 
 # Detailed Overview 
