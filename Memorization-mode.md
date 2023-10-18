@@ -17,11 +17,9 @@ To get started, choose the memorization option and select from seven different Q
 ### Result
 Only the name of the Surah will be shown, and the verse will be hidden. The accuracy of the recitation will be indicated by coloring the verses green. Additionally, verses will be colored differently based on the type of mistake.
 
-<div>
-<img src="https://github.com/GhalaMansour/group/blob/main/Memorization%20error.jpg" width="210" height="297"/>
-</div>
-
 ### Example
+You want to apply Recitation mode:
+
 </div>
 <div align="left">
 <a href="https://youtu.be/KHHjnx4CzN0">
