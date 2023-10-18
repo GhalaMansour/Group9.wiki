@@ -6,7 +6,7 @@ To get started, choose the memorization option and select from seven different Q
 
 ### Steps
 1. To begin reciting and recording your voice, simply tap on the microphone icon.
-2. After your recitation, the previously hidden verse will appear in grey.
+2. After your recitation, the verses will appear
 * If the verse is recited correctly, it will be colored green.
 * If there is an error in the recitation, the mistake will be highlighted in different colors based on the type of mistake:
     * Harakat mistakes will be colored red.
@@ -21,8 +21,8 @@ You want to apply Memorization mode:
 
 </div>
 <div align="left">
-<a href="https://youtu.be/KHHjnx4CzN0">
-<img src= "https://img.youtube.com/vi/KHHjnx4CzN0/0.jpg"
+<a href="https://youtu.be/dDxzCuz0gm4">
+<img src= "https://img.youtube.com/vi/dDxzCuz0gm4/0.jpg"
 style="width:50%;">
    </a>
 </div>
