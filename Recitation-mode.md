@@ -23,8 +23,8 @@ You want to apply Recitation mode:
 
 </div>
 <div align="left">
-<a href="https://www.youtube.com/watch?v=YD0uY39Tjec">
-<img src= "https://img.youtube.com/vi/YD0uY39Tjec/0.jpg"
+<a href="https://youtu.be/sj0Nt7I4ffA">
+<img src= "https://img.youtube.com/vi/sj0Nt7I4ffA/0.jpg"
 style="width:50%;">
    </a>
 </div>
