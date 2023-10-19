@@ -11,6 +11,6 @@
 
 * ## [Explain how the program works](https://github.com/GhalaMansour/group/wiki/Explain-how-the-program-working)
 
-* ## [For more information](https://github.com/GhalaMansour/group/wiki/Reference/_edit)
+* ## [For more information](https://github.com/GhalaMansour/group/wiki/For-more-informations)
 
 
