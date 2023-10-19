@@ -29,6 +29,13 @@ Overall, the application serves as a valuable tool to support users in reciting 
 
 **Enjoy a Visual Journey of Our App through This Video:**
 
-[![Video Guide](https://img.youtube.com/vi/xMHstS_SHAU/0.jpg)](https://www.youtube.com/watch?v=xMHstS_SHAU)
+</div>
+<div align="left">
+<a href="https://www.youtube.com/watch?v=vx8Dnl6WsL0">
+<img src= "https://img.youtube.com/vi/vx8Dnl6WsL0/0.jpg"
+style="width:50%;">
+   </a>
+</div>
+
 
 ## [Back](https://github.com/GhalaMansour/group/wiki#tahbber--)
