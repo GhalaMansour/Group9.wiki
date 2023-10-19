@@ -5,7 +5,7 @@ The activity diagram in the Tahbeer software documentation provides a visual rep
 ## Detailed Explanation:
 The activity diagram outlines the sequence of activities in the Tahbeer software. Here's a step-by-step explanation of the activities depicted in the diagram:
 
-<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041051.png" width="33%" />
+<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20051912.png" width="33%" />
 
 1.  "Check input":
 
@@ -19,7 +19,7 @@ The activity diagram outlines the sequence of activities in the Tahbeer software
  
  In summary, this flowchart represents a sequence of steps for checking input. If there is input, it proceeds to extract noise from the voice. If the input is empty, it prompts the user to re-read or re-enter the input data.
 
- <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041225.png" width="33%" />
+ <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20051943.png" width="33%" />
 
 This flowchart outlines a process for analyzing and processing user voice input. Here's a breakdown of the points in the flowchart:
 
@@ -44,7 +44,7 @@ In summary, this flowchart represents a sequence of steps for analyzing and proc
 
 Regenerate
 
-<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20041235.png" width="30%" />
+<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20051959.png" width="30%" />
 
 1. User enters the application.
 1. The welcome page is displayed, containing the application logo and a verse emphasizing the importance of reading the Qur'an correctly.
