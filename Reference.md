@@ -46,6 +46,7 @@ Surat Al-Ikhlas.
  
          Welcome page         Preferences page        Qur'an index page         Recitation page          Memorization page 
 
-
+***
+## [Back](https://github.com/GhalaMansour/group/wiki#tahbber--)
 
 
