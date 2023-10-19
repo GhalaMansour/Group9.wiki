@@ -20,7 +20,8 @@ Harakat (pronunciation) mistakes: Red color, Tajweed mistakes: Yellow color with
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20021439.png" width="30%"/> 
 
 ## Qiraat will be in the future work :
-The user can choose a specific Qira'ah "Ibn Amer Al-Shami", "Abu Omar al-Basri ", "Nafi", " Ibn Katheer ", or "Hamza " or Qira'at HAFS will be the default.  <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20031517.png" width="15%"/> 
+The user can choose a specific Qira'ah "Ibn Amer Al-Shami", "Abu Omar al-Basri ", "Nafi", " Ibn Katheer ", or "Hamza " or Qira'at HAFS will be the default. 
+ <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20031517.png" width="15%"/> 
 
 ## Qiraat available in the program :
 HAFS BIN ASIM. 
@@ -48,4 +49,5 @@ Surat Al-Ikhlas.
 
 ***
 
+## [Back](https://github.com/GhalaMansour/group/wiki#tahbber--)
 
