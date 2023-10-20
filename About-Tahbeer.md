@@ -4,7 +4,7 @@
 The Tahbeer Project is a software application designed to enhance the accuracy of Qur'an recitation and improve the learning experience for Muslims, as you can use it anywhere and at any time. This page provides a detailed overview of the project, including its features and limitations. It also includes an example video to demonstrate the application's capabilities
 
 # Detailed Overview 
-The Tahbeer Project is an application that assists users in reciting and learning the Holy Qur'an correctly, free of errors, whether in Harakat and Tajweed rules, or even in the loss or replacement of words. It utilizes a machine learning approach and natural language processing (NLP) techniques to provide reliable recitation and learning assistance. The application offers the following features:
+The Tahbeer Project is an application that assists users in reciting and learning the Holy Qur'an correctly, free of errors, whether in Harakat and Tajweed rules or even in the loss or replacement of words. It utilizes a machine learning approach and natural language processing (NLP) techniques to provide reliable recitation and learning assistance. The application offers the following features:
 
 * Recitation and Learning Assistance: Users can use the application to improve their Qur'an recitation and learning experience.
 * Qira'at and Learning Options: Users have the flexibility to choose different recitation styles (Qira'at) and types of learning, such as recitation or memorization.
