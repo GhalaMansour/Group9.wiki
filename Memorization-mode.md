@@ -19,7 +19,6 @@ Only the name of the Surah is shown, and the verses are hidden. The accuracy of 
 ## Example
 Watch this video to apply the Memorization  mode:
 
-
 </div>
 <div align="left">
 <a href="https://youtu.be/Qm1sb2lU8rY">
@@ -27,7 +26,6 @@ Watch this video to apply the Memorization  mode:
 style="width:50%;">
    </a>
 </div>
-
 
 ---
 ### [Back](https://github.com/GhalaMansour/group/wiki/Getting-started-with-Tahbeer-App)
