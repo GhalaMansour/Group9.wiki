@@ -19,7 +19,5 @@ The dataset was collected utilizing Google Forms and Qur’anic audio websites a
 There were two types of mistakes covered in this project:
 1. the Harakat and Tajweed rules were covered by machine learning (ML). 
 2. The second type, forgetting a word, replacing (word, word), forgetting (verse), and replacing (verse, verse) was covered using natural language processing (NLP).
-
-
 ***
 ## [Back](https://github.com/GhalaMansour/group/wiki#tahbber--)
