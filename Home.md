@@ -5,12 +5,8 @@
 
 * ## [About Tahbeer](https://github.com/GhalaMansour/group/wiki/About-Tahbeer )
 
-
 * ## [Getting Started with Tahbeer app](https://github.com/GhalaMansour/group/wiki/Getting-started-with-Tahbeer-App) 
-
 
 * ## [Explain how the program works](https://github.com/GhalaMansour/group/wiki/Explain-how-the-program-works)
 
 * ## [Reference](https://github.com/GhalaMansour/group/wiki/Reference)
-
-* ## [Erorr codes](https://github.com/GhalaMansour/group/wiki/Error-codes)
