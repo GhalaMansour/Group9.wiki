@@ -4,16 +4,14 @@ This application provides you with a way to recite and learn the Holy Qur'an eas
 ## Basic operations in the program :
 Users can choose the type of learning they want, whether it's reciting or memorizing, and detect errors in their voice. 
 
-## Types of mistakes covered in this project:
-The project covers two types of mistakes: the first type includes Harakat and Tajweed rules, which are covered by machine learning (ML). The second type includes forgetting a word, replacing (word, word), forgetting (verse), and replacing (verse, verse).
-
-## The dataset used in the project :  
-We collected the dataset from two sources: Google Forms and Qur'anic audio websites. The data was then labeled manually.
-
-
-
 ## Containing the index of the Surahs of the Holy Qur'an: 
 The application displays the index of the Surahs, along with the number of verses in each Surah and whether it is Makkyya or Madanyya.
+
+## Understanding and Resolving Error Codes:
+Users can refer to this section to learn more about specific errors they may encounter while using the Tahbeer program and find solutions to resolve them.
+
+## Types of mistakes covered in this project:
+The project covers two types of mistakes: the first type includes Harakat and Tajweed rules, which are covered by machine learning (ML). The second type includes forgetting a word, replacing (word, word), forgetting (verse), and replacing (verse, verse).
 
 ## Text coloring :
 * Harakat (pronunciation) mistakes: Red color.
@@ -47,6 +45,9 @@ Currently, Surat Al-Ikhlas is the only available surah. More surahs will be prov
 |<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20025923.png" width="20%"/>    <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20025932.png" width="18%"/> |Explain to us Suraah whether it is Makkyya or Madanyya. 
 |<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20032256.png" width="18%"/>|Showing the importance of reading the Qur’an correctly.|
  
+## The dataset used in the project :  
+We collected the dataset from two sources: Google Forms and Qur'anic audio websites. The data was then labeled manually.
+
 
 # User interface 
 The application consists of various pages, including:
