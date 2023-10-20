@@ -4,6 +4,9 @@
 ## How accurate is the Tahbeer software in detecting recitation errors?
    - The Tahbeer software has achieved high accuracy, with the Random Forest algorithm reaching 100% accuracy in detecting recitation errors during testing.
 
+## Is there an available API that I can utilize?
+
+
 ##  Does the Tahbeer software provide explanations for recitation mistakes?
    - Yes, the Tahbeer software provides explanations for recitation mistakes. It highlights errors in different colors, such as red for Harakat mistakes and yellow for Tajweed mistakes. It allows users to access detailed explanations for each mistake by pressing the verse number.
  
