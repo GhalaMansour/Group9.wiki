@@ -40,11 +40,6 @@ This flowchart represents a sequence of steps for analyzing and processing user 
 
 
 
-
-
-
-Regenerate
-
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20051959.png" width="47%" />
 
 1. Found an error:
