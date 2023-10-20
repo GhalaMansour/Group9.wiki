@@ -25,4 +25,4 @@ style="width:50%;">
 </div>
 
 ---
-## [Back](https://github.com/GhalaMansour/group/wiki#tahbber--)
+## [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
