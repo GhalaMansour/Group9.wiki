@@ -1,3 +1,4 @@
+***
 Welcome to Tahbeer, your comprehensive solution for Quran recitation and memorization. Our app is designed to assist you in your journey of connecting with the Quran and deepening your understanding of its teachings.
 
 Explore the following sections to make the most of Tahbeer:
@@ -16,6 +17,6 @@ Explore the following sections to make the most of Tahbeer:
 
 
 We're here to support you every step of the way. Start exploring Tahbeer today and unlock the power of the Quran like never before.
-
+***
 
 
