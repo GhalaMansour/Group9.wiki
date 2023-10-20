@@ -29,7 +29,7 @@ This flowchart outlines a process for analyzing and processing user voice input.
 sound to the natural language processors component.
 
 2. Take the user’s voice, convert it to text:
- The user's voice is transcribing or converting into text using a speech-to-text conversion process. This step allows for the voice data to be represented as text for further analysis.
+ *The user's voice is transcribed or converted into text using a speech-to-text conversion process. This step allows for the voice data to be represented as text for further analysis.
 
 3. Take the user’s voice and classify it:
 * The voice data, which is already transcribed into text, is subjected to a classification process. This step categorizes or labels the content based on its characteristics or context.
