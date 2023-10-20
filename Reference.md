@@ -1,4 +1,3 @@
-***
 ## Summary 
 This application provides you with a way to recite and learn the Holy Qur'an easily and quickly using a machine learning approach and natural language processing.
 
