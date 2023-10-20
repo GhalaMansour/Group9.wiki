@@ -21,8 +21,8 @@ You want to apply the Memorization mode:
 
 </div>
 <div align="left">
-<a href="https://youtu.be/dDxzCuz0gm4">
-<img src= "https://img.youtube.com/vi/dDxzCuz0gm4/0.jpg"
+<a href="https://youtu.be/Qm1sb2lU8rY">
+<img src= "https://img.youtube.com/vi/Qm1sb2lU8rY/0.jpg"
 style="width:50%;">
    </a>
 </div>
