@@ -1,3 +1,4 @@
+***
 # What is the Tahbeer Project?
 
 The Tahbeer Project is a software application designed to enhance the accuracy of Qur'an recitation and improve the learning experience for Muslims, as you can use it anywhere and at any time. This page provides a detailed overview of the project, including its features and limitations. It also includes an example video to demonstrate the application's capabilities
@@ -24,5 +25,5 @@ style="width:50%;">
    </a>
 </div>
 
----
+***
 ## [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
