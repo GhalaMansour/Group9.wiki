@@ -1,9 +1,8 @@
 # _Erorr codes_
 ## Learn more about error codes and how to resolve them.
 
-***
 ### Re-read message 
-* You did not enter any sound. To resolve this issue, please retry and ensure that your microphone is enabled 
+* You do not enter any sound. To resolve this issue, please retry and ensure that your microphone is enabled.
 
 ***
 
