@@ -1,26 +1,17 @@
 # What is the Tahbeer Project?
 
 *****
-The Tahbeer Project aims to enhance the accuracy of Qur'an recitation and improve the learning experience for Muslims. It uses advanced technologies like machine learning and natural language processing to provide a reliable tool that helps users read the Holy Qur'an correctly. The project's ultimate goal is to make Qur'an recitation easy and error-free, helping users improve their recitation skills effectively.
+The Tahbeer Project is a software application designed to enhance the accuracy of Qur'an recitation and improve the learning experience for Muslims, as you can use it anywhere and at any time. This page provides a detailed overview of the project, including its features and limitations. It also includes an example video to demonstrate the application's capabilities
 
 # Detailed Overview 
 ***
-The project is an application designed to assist users in reciting and learning the Holy Qur'an accurately. Here's an overview of what the application is and what it is not:
+The Tahbeer Project is an application that assists users in reciting and learning the Holy Qur'an correctly, free of errors, whether in Harakat and Tajweed rules, or even in the loss or replacement of words. It utilizes a machine learning approach and natural language processing (NLP) techniques to provide reliable recitation and learning assistance. The application offers the following features:
 
-**What the application is:**
-
-- An application for recitation and learning assistance of the Holy Qur'an.
-- Utilizes a machine learning approach and natural language processing (NLP) techniques.
-- Allows users to choose different Qira'at (recitation styles) and types of learning (recitation or memorization).
-- Provides an interface with the index of Surahs and verses of the Holy Qur'an.
-- Detects errors in the user's recitation and highlights them using color coding.
-- Offers mistake explanations and allows users to view explanations for specific mistakes.
-
-**What the application is not:**
-
-- It is not a standalone physical device but a software application.
-- It does not replace the importance of learning from qualified teachers or scholars.
-- It does not provide a comprehensive understanding of the Holy Qur'an without additional study and guidance.
+* Recitation and Learning Assistance: Users can use the application to improve their Qur'an recitation and learning experience.
+* Qira'at and Learning Options: Users have the flexibility to choose different recitation styles (Qira'at) and types of learning, such as recitation or memorization.
+* Surah and Verse Index: The application provides an interface with an index of Surahs and verses of the Holy Qur'an for easy navigation.
+* Error Detection and Explanations: The application detects errors in the user's recitation and highlights them using color coding. It also provides explanations for specific mistakes.
+* Complementary Learning: It's important to note that the application is not a replacement for learning from qualified teachers or scholars. It serves as a valuable tool that should be complemented with traditional learning methods and guidance.
 
 Overall, the application serves as a valuable tool to support users in reciting and learning the Holy Qur'an accurately, but it should be complemented with traditional learning methods and guidance from knowledgeable individuals.
 
