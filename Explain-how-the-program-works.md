@@ -1,3 +1,4 @@
+***
 # Understanding the Activity Diagram for Developers
 ## Introduction:
 The activity diagram in the Tahbeer software documentation provides a visual representation of the workflow and interactions within the system. This page aims to help developers understand the activity diagram and its significance in the software development process.
@@ -61,5 +62,5 @@ In summary, this flowchart outlines a decision-making process for handling error
 
 ## Conclusion:
 Understanding the activity diagram is crucial for developers working on the Tahbeer software. It provides a visual representation of the workflow and helps ensure the accurate implementation of recitation and memorization functionalities. By following the explanations, code examples, and best practices mentioned on this page, developers can effectively contribute to the development of the Tahbeer software."
-
-## [Back](https://github.com/GhalaMansour/group/wiki#tahbber--)
+***
+## [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
