@@ -5,7 +5,7 @@ The activity diagram in the Tahbeer software documentation provides a visual rep
 ## Detailed Explanation:
 The activity diagram outlines the sequence of activities in the Tahbeer software. Here's a step-by-step explanation of the activities depicted in the diagram:
 
-<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20051912.png" width="33%" />
+<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20051912.png" width="50%" />
 
 1.  "Check input":
 
@@ -17,26 +17,26 @@ The activity diagram outlines the sequence of activities in the Tahbeer software
 
 * If the input is determined to be empty, the program takes an alternative action by displaying an error message that says "Re-read." This instructs the user or system to reread or provide input again.
  
- In summary, this flowchart represents a sequence of steps for checking input. If there is input, it proceeds to extract noise from the voice. If the input is empty, it prompts the user to re-read or re-enter the input data.
+  This flowchart represents a sequence of steps for checking input. If there is input, it proceeds to extract noise from the voice. If the input is empty, it prompts the user to re-read or re-enter the input data.
 
- <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20051943.png" width="33%" />
+ <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20051943.png" width="50%" />
 
 This flowchart outlines a process for analyzing and processing user voice input. Here's a breakdown of the points in the flowchart:
 
 1. "Analysis of the voice":
-* In this step, the user's voice input is analyzed sent to the ML component wich sends the
+* In this step, the user's voice input is analyzed and sent to the ML component which sends the
 sound to the natural language processors component.
 
 2. "Take user’s voice, convert it to text":
- The user's voice is transcribed or converted into text using a speech-to-text conversion process. This step allows for the voice data to be represented as text for further analysis.
+ The user's voice is transcribing or converting into text using a speech-to-text conversion process. This step allows for the voice data to be represented as text for further analysis.
 
 3. "Take the user’s voice and classify it":
 * The voice data, which is already transcribed into text, is subjected to a classification process. This step categorizes or labels the content based on its characteristics or context.
 
 4. "Compare the text with text in the database":
-* The text resulting from the user's voice input is compared with text data stored in a database. This could be for the purpose of matching, searching, or finding relevant information.
+* The text resulting from the user's voice input is compared with text data stored in a database. This could be to match, search, or find relevant information.
 
-In summary, this flowchart represents a sequence of steps for analyzing and processing user voice input. It converts the voice to text, classifies the content, and then compares it with text data in a database, possibly for information retrieval or matching purposes.
+This flowchart represents a sequence of steps for analyzing and processing user voice input. It converts the voice to text, classifies the content, and compares it with text data in a database, possibly for information retrieval or matching purposes.
 
 
 
@@ -45,7 +45,7 @@ In summary, this flowchart represents a sequence of steps for analyzing and proc
 
 Regenerate
 
-<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20051959.png" width="30%" />
+<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20051959.png" width="47%" />
 
 1. Found an error:
 
