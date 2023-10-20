@@ -1,4 +1,4 @@
-# _Erorr codes_
+# _Error codes_
 ## Learn more about error codes and how to resolve them.
 
 ### Re-read message 
