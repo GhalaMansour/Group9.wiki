@@ -16,7 +16,6 @@ The project covers two types of mistakes: the first type includes Harakat and Ta
 ## Text coloring :
 * Harakat (pronunciation) mistakes: Red color.
 * Tajweed mistakes: Yellow color with mistake explanation.
-
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20021439.png" width="30%"/> 
 
 ## Qiraat available in the program :
@@ -29,16 +28,12 @@ In the future, we will include Qira'at HAFS as the default option. Users will al
 * "Nafi".
 * "Ibn Katheer ".
 * "Hamza ". 
-
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20031517.png" width="15%"/> 
 
 ## Available Surahs in the program:
 In the current version of Tahbeer, we offer Surah Al-Ikhlas for recitation and memorization. Additional Surahs will be added in future updates.
 
-
 ## Icons and their explanations:
-
-
 |   Icon |  Explain  |
 | -------------- | -------------- |
 |<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20032808.png" width="30%"/>     |It is used to initiate or stop the process of capturing audio. This icon signifies the ability to record, save, or transmit audio content within the application.     |  
@@ -48,7 +43,6 @@ In the current version of Tahbeer, we offer Surah Al-Ikhlas for recitation and m
  
 ## The dataset used in the project :  
 We collected the dataset from two sources: Google Forms and Qur'anic audio websites. The data was then labeled manually.
-
 
 ## User interface 
 The application consists of various pages, including:
@@ -64,4 +58,3 @@ The application consists of various pages, including:
 ***
 
 ### [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
-
