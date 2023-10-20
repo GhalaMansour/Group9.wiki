@@ -13,4 +13,3 @@
 
 * ## [Reference](https://github.com/GhalaMansour/group/wiki/Reference)
 
-* ## [Erorr codes](https://github.com/GhalaMansour/group/wiki/Error-codes)
