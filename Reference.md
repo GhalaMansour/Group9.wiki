@@ -33,8 +33,9 @@ In the future, we will include Qira'at HAFS as the default option. Users will al
 
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20031517.png" width="15%"/> 
 
-## Recitation surah available in the program :
-Currently, Surat Al-Ikhlas is the only available surah. More surahs will be provided in future updates.
+## Available Surahs in the Program:
+In the current version of Tahbeer, we offer Surah Al-Ikhlas for recitation and memorization. Additional Surahs will be added in future updates.
+
 
 ## Icons and their explanations:
 
