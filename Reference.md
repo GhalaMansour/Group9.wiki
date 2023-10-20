@@ -33,7 +33,7 @@ In the future, we will include Qira'at HAFS as the default option. Users will al
 
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20031517.png" width="15%"/> 
 
-## Available Surahs in the Program:
+## Available Surahs in the program:
 In the current version of Tahbeer, we offer Surah Al-Ikhlas for recitation and memorization. Additional Surahs will be added in future updates.
 
 
@@ -51,7 +51,7 @@ In the current version of Tahbeer, we offer Surah Al-Ikhlas for recitation and m
 We collected the dataset from two sources: Google Forms and Qur'anic audio websites. The data was then labeled manually.
 
 
-# User interface 
+## User interface 
 The application consists of various pages, including:
 
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20034810.png" width="15%"/>
