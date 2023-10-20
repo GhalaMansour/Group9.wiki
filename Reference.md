@@ -41,7 +41,7 @@ Currently, Surat Al-Ikhlas is the only available surah. More surahs will be prov
 |   Icon |  Explain  |
 | -------------- | -------------- |
 |<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20032808.png" width="30%"/>     |It is used to initiate or stop the process of capturing audio. This icon signifies the ability to record, save, or transmit audio content within the application.     |  
-|<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20025018.png" width="30%"/>|The "To start, click here" icon It's used to launch or open the application, initiating its functionality with tap.   | 
+|<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20025018.png" width="30%"/>|The "للبدء اضغط هنا " icon It's used to launch or open the application, initiating its functionality with tap.   | 
 |<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20025923.png" width="20%"/>    <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20025932.png" width="18%"/> |Explain to us Suraah whether it is Makkyya or Madanyya. 
 |<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20032256.png" width="18%"/>|Showing the importance of reading the Qur’an correctly.|
  
