@@ -1,3 +1,4 @@
+***
 # Summary 
 This application provides you with a way to recite and learn the Holy Qur'an easy and quickly using a machine learning approach and natural language processing.
 
@@ -62,5 +63,5 @@ The application consists of various pages, including:
 
 ***
 
-## [Back](https://github.com/GhalaMansour/group/wiki#tahbber--)
+## [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
 
