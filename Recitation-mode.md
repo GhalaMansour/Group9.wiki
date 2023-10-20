@@ -18,7 +18,7 @@ To get started, choose the recitation mode and select from seven different Qiraa
 The name of the Surah and its verses are displayed on the screen, and the accuracy of the recitation is indicated by coloring the verses green. Additionally, verses are colored differently based on the type of mistake.
 
 ### Example
-You want to apply the Recitation mode:
+Watch this video to apply the Recitation mode:
 
 </div>
 <div align="left">
