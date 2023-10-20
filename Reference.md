@@ -54,7 +54,5 @@ The application consists of various pages, including:
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20034700.png" width="14.6%"/>
  
          Welcome page         Preferences page        Qur'an index page         Recitation page          Memorization page 
-
 ***
-
 ### [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
