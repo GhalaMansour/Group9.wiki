@@ -1,11 +1,11 @@
 ***
-### Summary
+## Summary
 When using a Quranic text app or website, you may want to select a specific Surah (chapter) or verse for memorization or recitation. This will help you learn how to choose a specific Surah or verse in the Quranic Tahbeer app.
 
-### prerequisites
+## prerequisites
 Open the Quranic Tahbeer App
 
-### Steps
+## Steps
 1. On the main screen, tap **" للبدء اضغط هنا "**.
 2. Choose a specific Qira'ah from the available options or Qira'at HAFS is the default.
 3. Select the type of learning you want by tapping either the Memorization **"حفظ"** or Recitation **"تلاوة"** button.
@@ -13,11 +13,11 @@ Open the Quranic Tahbeer App
 5. To choose a specific Surah, tap on its name or number in the index. This takes you to a list of verses within that Surah.
 6. Select the verses you want to start from, whether memorization or recitation.
 
-### Result
+## Result
 * In [Memorization mode](https://github.com/GhalaMansour/group/wiki/Memorization-mode), Only the name of the Surah is shown, and the verses are hidden.
 * In [Recitation mode](https://github.com/GhalaMansour/group/wiki/Recitation-mode), The name of the Surah and its verses are displayed on the screen.
 
-### Example
+## Example
 You want to recite Surah Al-Ikhlas:
 
 <div>
