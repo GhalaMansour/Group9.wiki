@@ -40,26 +40,26 @@ This flowchart represents a sequence of steps for analyzing and processing user 
 
 
 
-<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20051959.png" width="47%" />
+<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-20%20140703.png" width="47%" />
 
-1. Found an error:
+1. Find an error:
 
 * This is the starting point of the process. It signifies that an error has been identified or encountered during some task or operation.
-2. Did not find errors:
+2. Do not find errors:
 
-* This represents an alternative path where no errors have been found. In this case, the process continues without addressing any issues.
+* This represents an alternative path where no errors are found. In this case, the process continues without addressing any issues.
 3. Show marked errors location and explanation:
 
-* If an error is detected, this step indicates that the process should provide details about the location of the error and an explanation of what went wrong.
+* If an error is detected, this step indicates that the process provides details about the location of the error and an explanation of what goes wrong.
 End the process:
 
-This is the concluding step of the process. It signifies that the process is complete, whether errors were found or not, and it is time to exit or conclude the current task.
+This is the concluding step of the process. It signifies that the process is complete, whether errors are found or not, and it is time to exit or conclude the current task.
 In summary, this flowchart outlines a decision-making process for handling errors. If an error is identified, the process proceeds to display information about the error's location and explanation before concluding. If no errors are found, it simply continues without addressing issues.
 
 
 
 
 ## Conclusion:
-Understanding the activity diagram is crucial for developers working on the Tahbeer software. It provides a visual representation of the workflow and helps ensure the accurate implementation of recitation and memorization functionalities. By following the explanations, code examples, and best practices mentioned on this page, developers can effectively contribute to the development of the Tahbeer software.
+Understanding the activity diagram is crucial for developers working on the Tahbeer software. It provides a visual representation of the workflow and helps ensure the accurate implementation of recitation and memorization functionalities. By following the explanations, code examples, and best practices mentioned on this page, developers can effectively contribute to the development of the Tahbeer software."
 
 ## [Back](https://github.com/GhalaMansour/group/wiki#tahbber--)
