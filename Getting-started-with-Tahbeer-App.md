@@ -1,4 +1,3 @@
-***
 ## Summary
 When using a Quranic text app or website, you may want to select a specific Surah (chapter) or verse for memorization or recitation. This will help you learn how to choose a specific Surah or verse in the Quranic Tahbeer app.
 
