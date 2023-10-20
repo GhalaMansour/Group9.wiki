@@ -27,7 +27,7 @@ Overall, the application serves as a valuable tool to support users in reciting 
 # Example
 ---
 
-**Enjoy a Visual Journey of Our App through This Video:**
+Watch this video to get a visual demonstration of the app's features. 
 
 </div>
 <div align="left">
@@ -37,5 +37,5 @@ style="width:50%;">
    </a>
 </div>
 
-
+---
 ## [Back](https://github.com/GhalaMansour/group/wiki#tahbber--)
