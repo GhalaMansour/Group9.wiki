@@ -19,7 +19,7 @@ The activity diagram outlines the sequence of activities in the Tahbeer software
  
   This flowchart represents a sequence of steps for checking input. If there is input, it proceeds to extract noise from the voice. If the input is empty, it prompts the user to re-read or re-enter the input data.
 
- <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20051943.png" width="50%" />
+ <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-20%20145559.png" width="50%" />
 
 This flowchart outlines a process for analyzing and processing user voice input. Here's a breakdown of the points in the flowchart:
 
