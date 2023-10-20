@@ -24,7 +24,7 @@ You want to recite Surah Al-Ikhlas:
 </div>
 
 ---
-### [Back](https://github.com/GhalaMansour/group/wiki#tahbber--)
+### [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
 
 
 
