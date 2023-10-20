@@ -4,7 +4,7 @@
 ## How accurate is the Tahbeer software in detecting recitation errors?
    - The Tahbeer software has achieved high accuracy, with the Random Forest algorithm reaching 100% accuracy in detecting recitation errors during testing.
 
-## Is there an available API that I can utilize?
+## How does the program work?
 
 
 ##  Does the Tahbeer software provide explanations for recitation mistakes?
