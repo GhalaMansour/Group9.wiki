@@ -3,48 +3,39 @@
 The activity diagram in the Tahbeer software documentation provides a visual representation of the workflow and interactions within the system. This page aims to help developers understand the activity diagram and its significance in the software development process.
 
 ## Detailed Explanation:
-The activity diagram outlines the sequence of activities in the Tahbeer software. Here's a step-by-step explanation of the activities depicted in the diagram:
+The activity diagram outlines the sequence of activities in the Tahbeer software. It visualizes the steps involved in processing user voice input and handling errors. Let's explore each flowchart in detail:
+
+### Flowchart 1: Checking Input
 
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20051912.png" width="50%" />
 
-1.  Check input:
-* In this step, the program are verifying whether there is any input to process.
-2. If there is input:
-* If there is input available, the program moves forward to perform a specific action, which is "Extract the noise from the voice."
-3. If the input is empty:
-* If the input is determined to be empty, the program takes an alternative action by displaying an error message that says "Re-read." This instructs the user or system to reread or provide input again.
+This flowchart represents a sequence of steps for checking input. Here's a step-by-step explanation:
+1. **Check input:** The program verifies whether there is any input to process.
+1. **If there is input:** If there is input available, the program proceeds to extract noise from the voice.
+1. **If the input is empty:** If the input is determined to be empty, the program displays an error message instructing the user or system to re-read or re-enter the input data.
  ***
-  This flowchart represents a sequence of steps for checking input. If there is input, it proceeds to extract noise from the voice. If the input is empty, it prompts the user to re-read or re-enter the input data.
+
+### Flowchart 2: Voice Input Analysis and Processing
 
  <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-20%20145559.png" width="50%" />
 
-This flowchart outlines a process for analyzing and processing user voice input. Here's a breakdown of the points in the flowchart:
-1. Analysis of the voice:
-* In this step, the user's voice input is analyzed and sent to the ML component which sends the
-sound to the natural language processors component.
-2. Take the user’s voice, convert it to text:
-* The user's voice is transcribed or converted into text using a speech-to-text conversion process. This step allows for the voice data to be represented as text for further analysis.
-3. Take the user’s voice and classify it:
-* The voice data, which is already transcribed into text, is subjected to a classification process. This step categorizes or labels the content based on its characteristics or context.
-4. Compare the text with text in the database:
-* The text resulting from the user's voice input is compared with text data stored in a database. This could be to match, search, or find relevant information.
+This flowchart represents the steps for analyzing and processing user voice input. Here's a detailed explanation of each step:
+1. **Analysis of the voice:** The user's voice input is analyzed by sending it to the ML component, which utilizes advanced algorithms to extract relevant features from the sound.
+1. **Convert voice to text:** The voice analysis result is converted to text using a speech-to-text conversion process.
+1. **Classify the text:** The transcribed text is classified based on its characteristics or context, helping identify the nature and purpose of the user's input.
+1. **Compare text with database:** The program compares the classified text with data stored in a database, facilitating information retrieval, matching, or searching for relevant data.
 ***
-This flowchart represents a sequence of steps for analyzing and processing user voice input. It converts the voice to text, classifies the content, and compares it with text data in a database, possibly for information retrieval or matching purposes.
+### Flowchart 3: Handling Errors
 
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-20%20140703.png" width="47%" />
 
-1. Find an error:
-* This is the starting point of the process. It signifies that an error has been identified or encountered during some task or operation.
-2. Do not find errors:
-* This represents an alternative path where no errors are found. In this case, the process continues without addressing any issues.
-3. Show marked errors location and explanation:
-* If an error is detected, this step indicates that the process provides details about the location of the error and an explanation of what goes wrong.
-End the process:
-
-This is the concluding step of the process. It signifies that the process is complete, whether errors are found or not, and it is time to exit or conclude the current task.
-In summary, this flowchart outlines a decision-making process for handling errors. If an error is identified, the process proceeds to display information about the error's location and explanation before concluding. If no errors are found, it simply continues without addressing issues.
-
+This flowchart represents the steps for handling errors. Here's an explanation of each step:
+1. **Find an error:** This step signifies that an error has been identified or encountered during a task or operation.
+1. **Do not find errors:** If no errors are found, the process continues without addressing any issues.
+1. **Show marked errors location and explanation:** If an error is detected, this step provides details about the error's location and an explanation of what went wrong.
+1. **End the process:** This step concludes the process, whether errors are found or not.
+***
 ## Conclusion:
-Understanding the activity diagram is crucial for developers working on the Tahbeer software. It provides a visual representation of the workflow and helps ensure the accurate implementation of recitation and memorization functionalities. By following the explanations, code examples, and best practices mentioned on this page, developers can effectively contribute to the development of the Tahbeer software."
+Understanding the activity diagram is crucial for developers working on the Tahbeer software. It provides a visual representation of the workflow, including input checking, voice analysis and processing, and error handling. By following the explanations, code examples, and best practices mentioned on this page, developers can effectively contribute to the development of the Tahbeer software.
 ***
 ### [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
