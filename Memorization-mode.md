@@ -2,7 +2,7 @@
 Whether you are a beginner or an advanced memorizer, the Tahbeer Quranic App is a valuable resource that supports and enhances your journey of Quranic memorization.
 
 ## Prerequisites
-To get started, choose the "**حفظ**" option and select from seven different Qiraat styles, then the Surah name
+To get started, choose the " <img src= "https://github.com/GhalaMansour/Group9/blob/main/%D8%B2%D8%B1%20%D8%A7%D9%84%D8%AD%D9%81%D8%B8.jpg" > " option and select from seven different Qiraat styles, then the Surah name
 
 ## Steps
 1. To begin reciting and recording your voice, simply tap on the microphone icon.
