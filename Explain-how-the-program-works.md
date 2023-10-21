@@ -15,7 +15,7 @@ This flowchart represents a sequence of steps for checking input. Here's a step-
 1. **Check input:** The program verifies whether there is any input to process.
 1. **If there is input:** If there is input available, the program proceeds to extract noise from the voice.
 1. **If the input is empty:** If the input is determined to be empty, the program displays an error message instructing the user or system to re-read or re-enter the input data.
- ***
+ ---
 
 ### Flowchart 2: Voice Input Analysis and Processing
 
@@ -45,4 +45,6 @@ This flowchart represents the steps for handling errors. Here's an explanation o
 ## Conclusion:
 Understanding the activity diagram is crucial for developers working on the Tahbeer software. It provides a visual representation of the workflow, including input checking, voice analysis and processing, and error handling. By following the explanations, code examples, and best practices mentioned on this page, developers can effectively contribute to the development of the Tahbeer software.
 ***
+
+ **Page 6**
 ### [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
