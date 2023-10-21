@@ -19,4 +19,3 @@ Explore the following sections to make the most of Tahbeer:
 We're here to support you every step of the way. Start exploring Tahbeer today and unlock the power of the Quran like never before.
 ***
 
-**Page 1**
