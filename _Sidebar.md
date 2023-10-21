@@ -3,7 +3,7 @@
 
 
 
-* ## [About Tahbeer application](https://github.com/GhalaMansour/group/wiki/About-Tahbeer )
+* ## [About Tahbeer application](https://github.com/GhalaMansour/Group9/wiki/About-Tahbeer-application)
 
 
 * ## [Getting Started with Tahbeer application ](https://github.com/GhalaMansour/Group9/wiki/Getting-started-with-Tahbeer-application) 
