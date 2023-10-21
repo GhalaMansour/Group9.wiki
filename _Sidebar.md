@@ -3,13 +3,13 @@
 
 
 
-* ## [About Tahbeer application](https://github.com/GhalaMansour/Group9/wiki/About-Tahbeer-application)
+ ## [1. About Tahbeer application](https://github.com/GhalaMansour/Group9/wiki/About-Tahbeer-application)
 
 
-* ## [Getting Started with Tahbeer application ](https://github.com/GhalaMansour/Group9/wiki/Getting-started-with-Tahbeer-application) 
+ ## [2. Getting Started with Tahbeer application ](https://github.com/GhalaMansour/Group9/wiki/Getting-started-with-Tahbeer-application) 
 
 
-* ## [Explain how the program works](https://github.com/GhalaMansour/group/wiki/Explain-how-the-program-works)
+ ## [3. Explain how the program works](https://github.com/GhalaMansour/group/wiki/Explain-how-the-program-works)
 
-* ## [Reference](https://github.com/GhalaMansour/group/wiki/Reference)
+ ## [4. Reference](https://github.com/GhalaMansour/group/wiki/Reference)
 
