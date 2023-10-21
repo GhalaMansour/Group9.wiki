@@ -18,7 +18,7 @@ To get started, choose the **" تلاوة "** mode and select from seven differe
 The name of the Surah and its verses are displayed on the screen, and the accuracy of the recitation is indicated by coloring the verses green. Additionally, verses are colored differently based on the type of mistake.
 
 ## Example
- <img src="https://github.com/GhalaMansour/Group9/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-21%20093823.png"  width="30" height="25">   _**Watch this video to apply the Recitation mode:**_
+ <img src="https://github.com/GhalaMansour/Group9/blob/main/video%20icon.png"  width="40" height="35">   _**Watch this video to apply the Recitation mode:**_
 
 </div>
 <div align="left">
