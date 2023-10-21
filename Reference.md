@@ -2,7 +2,7 @@
 This application provides you with a way to recite and learn the Holy Qur'an easily and quickly using a machine learning approach and natural language processing.
 
 ## Basic operations in the program :
-Users can choose the learning way they want, whether reciting or memorizing, and detect errors in their reading. 
+Users can choose the learning way they want, whether reciting or memorizing and detect errors in their reading. 
 
 ## The dataset used in the project :  
 We collected the dataset from two sources: Google Forms and Qur'anic audio websites. The data was then labeled manually.
@@ -46,8 +46,5 @@ You can refer to this section [_Error codes_](https://github.com/GhalaMansour/gr
 |<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20025923.png" width="50%"/>    <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20025932.png" width="44%"/> |These icons are useful in distinguishing between whether a surah in the Qur’an is Makkiyyah (revealed in Makkah) or Madaniyyah (revealed in Madinah). 
 |<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20032256.png" width="80%"/>|The program logo features an image of the Qur'an along with the Qur'anic verse "وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا" (Surah Al-Muzzammil, Verse 4). The logo represents the importance of reciting the Qur'an with proper recitation and emphasizes the significance of the verse's message.|
  
-
 ***
-
-
 ### [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
