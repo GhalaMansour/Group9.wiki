@@ -41,5 +41,6 @@ style="width:50%;">
 </div>
 
 ***
-**Page 1**
+<div align="right">Page 1</div>
+
 ### [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
