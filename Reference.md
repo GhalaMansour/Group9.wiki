@@ -59,4 +59,6 @@ The application consists of various pages, including:
  
         Welcome page         Preferences page        Qur'an index page         Recitation page          Memorization page 
 ***
+
+ **Page 7**
 ### [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
