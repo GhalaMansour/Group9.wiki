@@ -9,6 +9,8 @@ The activity diagram outlines the sequence of activities in the Tahbeer software
 
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20051912.png" width="50%" />
 
+<sup>Figure 1: Activity diagram representing the sequence of steps for checking input (created using SmartArt).</sub>
+
 This flowchart represents a sequence of steps for checking input. Here's a step-by-step explanation:
 1. **Check input:** The program verifies whether there is any input to process.
 1. **If there is input:** If there is input available, the program proceeds to extract noise from the voice.
@@ -19,7 +21,10 @@ This flowchart represents a sequence of steps for checking input. Here's a step-
 
  <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-20%20145559.png" width="50%" />
 
-This flowchart represents the steps for analyzing and processing user voice input. Here's a detailed explanation of each step:
+<sup>Figure 2:Activity diagram illustrating the steps for analyzing and processing user voice input (created using SmartArt).</sup>
+
+This flowchart represents the steps for analyzing and processing user voice input. All of these steps work simultaneously between the "fork" and "join" points. This means that these steps are executed in parallel, allowing for efficient processing of user voice input.
+ Here's a detailed explanation of each step:
 1. **Analysis of the voice:** The user's voice input is analyzed by sending it to the ML component, which utilizes advanced algorithms to extract relevant features from the sound.
 1. **Convert voice to text:** The voice analysis result is converted to text using a speech-to-text conversion process.
 1. **Classify the text:** The transcribed text is classified based on its characteristics or context, helping identify the nature and purpose of the user's input.
@@ -28,6 +33,8 @@ This flowchart represents the steps for analyzing and processing user voice inpu
 ### Flowchart 3: Handling Errors
 
 <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-20%20140703.png" width="47%" />
+
+<sup>Figure 3:Activity diagram demonstrating the steps for handling errors (created using SmartArt).</sup>
 
 This flowchart represents the steps for handling errors. Here's an explanation of each step:
 1. **Find an error:** This step signifies that an error has been identified or encountered during a task or operation.
