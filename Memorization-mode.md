@@ -31,5 +31,5 @@ style="width:50%;">
 ***
 
 
- **Page 4**
+
 ### [Back](https://github.com/GhalaMansour/group/wiki/Getting-started-with-Tahbeer-App)
