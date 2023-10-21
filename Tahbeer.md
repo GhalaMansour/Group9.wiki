@@ -3,7 +3,7 @@ Welcome to Tahbeer, your comprehensive solution for Quran recitation and memoriz
 
 Explore the following sections to make the most of Tahbeer:
 
-* ## [About Tahbeer](https://github.com/GhalaMansour/group/wiki/About-Tahbeer ):
+* ## [About Tahbeer](https://github.com/GhalaMansour/Group9/wiki/About-Tahbeer-application ):
     Learn more about our app, its mission, and how it can benefit your Quranic studies.
 
 * ## [Getting Started with Tahbeer app](https://github.com/GhalaMansour/group/wiki/Getting-started-with-Tahbeer-App):
