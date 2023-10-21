@@ -21,5 +21,5 @@ There were two types of mistakes covered in this project:
 2. The second type, forgetting a word, replacing (word, word), forgetting (verse), and replacing (verse, verse) was covered using natural language processing (NLP).
 ***
 
- **Page 9**
+
 ## [Back](https://github.com/GhalaMansour/group/wiki#tahbber--)
