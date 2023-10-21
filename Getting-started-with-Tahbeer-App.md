@@ -25,4 +25,6 @@ Open the Quranic Tahbeer App
 
 <sub>(Infographic on setting up Surah Al-Ikhlas)</sub>
 ***
+
+ **Page 3**
 ### [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
