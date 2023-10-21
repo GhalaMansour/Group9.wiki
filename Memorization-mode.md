@@ -16,14 +16,6 @@ To get started, choose the **" حفظ "** option and select from seven different
 ## Result
 Only the name of the Surah is shown, and the verses are hidden. The accuracy of the recitation is indicated by coloring the verses green. Additionally, verses are colored differently based on the type of mistake.
 
-<div>
-<img src="https://github.com/GhalaMansour/Group9/blob/main/memorization%20infographic.png" width="320" height="600"/>
-</div>
-
-<sub>(Infographic on applying memoraization mode)</sub>
-
-
-
 ## Example
  <img src="https://github.com/GhalaMansour/Group9/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-21%20093823.png"  width="30" height="25">  **_Watch this video to apply the Memorization  mode:_**
 
