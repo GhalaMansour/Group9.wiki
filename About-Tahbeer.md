@@ -26,6 +26,5 @@ style="width:50%;">
 
 ***
 
- **Page 2**
 ### [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
 
