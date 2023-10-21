@@ -9,6 +9,12 @@ Open the Quranic Tahbeer application
 
 2. Choose a specific Qira'ah from the available options or Qira'at HAFS will be the default.
 3. Select the type of learning you want by tapping either the Memorization **"حفظ"** or Recitation **"تلاوة"** button.
+</div>
+<div align="center">
+<img src=" https://github.com/GhalaMansour/Group9/blob/main/%D8%B2%D8%B1%20%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%85.jpg">
+ </a>
+</div>
+
 4. Search for the Surah in the Quran index, which displays a list of Surahs from the Quran.
 5. To choose a specific Surah, tap on its name or number in the index. This takes you to a list of verses within that Surah.
 6. Select the verses you want to start from, whether memorization or recitation.
