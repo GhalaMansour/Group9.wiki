@@ -5,7 +5,6 @@ Tahbeer is a software application designed to enhance the accuracy of Qur'an rec
 ## Detailed Overview 
 Tahbeer is an innovative software application that improves the accuracy of Qur'an recitation and enhances the learning experience for Muslims. It uses machine learning algorithms and natural language processing techniques to provide reliable recitation assistance. It ensures that you follow the Harakat and Tajweed rules and helps you address errors like word loss or replacement. Tahbeer covers everything you need to improve your recitation.
 
-
 </div>
 <div align="center">
 <img src="https://github.com/GhalaMansour/Group9/blob/main/feauters%20infographic.png"  width="250" height="450">
@@ -31,7 +30,7 @@ In this infographic, we highlight the key features of Tahbeer, a powerful softwa
 By using these features, Tahbeer becomes a valuable tool that supports you in reciting and learning the Holy Qur'an accurately. It empowers you to deepen your connection with the Qur'an while complementing your traditional learning journey.
 
 ## Example
- <img src="https://github.com/GhalaMansour/Group9/blob/main/video%20icon.png"  width="40" height="35"> **_Take a moment to watch the video, which provides an explanation of what the Tahbeer app is, highlights its capabilities, and demonstrates the importance of reading the Qur'an._**
+ <img src="https://github.com/GhalaMansour/Group9/blob/main/video%20icon.png"  width="40" height="35"> **_Take a moment to watch the video, which explains what the Tahbeer app is, highlights its capabilities, and demonstrates the importance of reading the Qur'an._**
 
 </div>
 <div align="left">
@@ -42,5 +41,4 @@ style="width:50%;">
 </div>
 
 ***
-
 ### [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
