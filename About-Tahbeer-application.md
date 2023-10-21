@@ -7,7 +7,6 @@ The Tahbeer is an application that assists users in reciting and learning the Ho
 
 <img src="https://github.com/GhalaMansour/Group9/blob/main/feauters%20infographic.png"  width="250" height="450">
 
-
 * Recitation and Learning Assistance: Users can use the application to improve their Qur'an recitation and learning experience.
 * Qira'at and Learning Options: Users have the flexibility to choose different recitation styles (Qira'at) and types of learning, such as recitation or memorization.
 * Surah and Verse Index: The application provides an interface with an index of Surahs and verses of the Holy Qur'an for easy navigation.
@@ -17,7 +16,7 @@ The Tahbeer is an application that assists users in reciting and learning the Ho
 Overall, the application serves as a valuable tool to support users in reciting and learning the Holy Qur'an accurately, but it should be complemented with traditional learning methods and guidance from knowledgeable individuals.
 
 ## Example
- <img src="https://github.com/GhalaMansour/Group9/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-21%20093823.png"  width="25" height="25"> **_Watch this video to get a visual demonstration of the app's features._**
+ <img src="https://github.com/GhalaMansour/Group9/blob/main/video%20icon.png"  width="40" height="35"> **_Watch this video to get a visual demonstration of the app's features._**
 
 </div>
 <div align="left">
