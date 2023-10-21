@@ -8,7 +8,7 @@ Users can choose the type of learning they want, whether it's reciting or memori
 The application displays the index of the Surahs, along with the number of verses in each Surah and whether it is Makkyya or Madanyya.
 
 ## Understanding and Resolving Error Codes:
-You can refer to this section [Error codes](https://github.com/GhalaMansour/group/wiki/Error-codes) to learn more about specific errors they may encounter while using the Tahbeer program and find solutions to resolve them.
+You can refer to this section [_Error codes_](https://github.com/GhalaMansour/group/wiki/Error-codes) to learn more about specific errors they may encounter while using the Tahbeer program and find solutions to resolve them.
 
 ## Types of mistakes covered in this project:
 The project covers two types of mistakes: the first type includes Harakat and Tajweed rules, which are covered by machine learning (ML). The second type includes forgetting a word, replacing (word, word), forgetting (verse), and replacing (verse, verse).
