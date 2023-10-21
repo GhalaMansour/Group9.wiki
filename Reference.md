@@ -47,18 +47,7 @@ You can refer to this section [_Error codes_](https://github.com/GhalaMansour/gr
 |<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20032256.png" width="80%"/>|The program logo features an image of the Qur'an along with the Qur'anic verse "وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا" (Surah Al-Muzzammil, Verse 4). The logo represents the importance of reciting the Qur'an with proper recitation and emphasizes the significance of the verse's message.|
  
 
-
-## User interface 
-The application consists of various pages, including:
-
-<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20034810.png" width="15%"/>
-<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20034800.png" width="15%"/>
- <img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20034746.png" width="14.9%"/>
-<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20034622.png" width="15%"/>
-<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-19%20034700.png" width="14.6%"/>
- 
-        Welcome page         Preferences page        Qur'an index page         Recitation page          Memorization page 
 ***
 
- **Page 7**
+
 ### [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
