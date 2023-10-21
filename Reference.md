@@ -12,8 +12,8 @@ The application displays the index of the Surahs, along with the number of verse
 
 ## Types of mistakes covered in this project:
 The project covers two types of mistakes:
-1. Harakat and Tajweed rules, which are covered by machine learning (ML). 
-2.  forgetting a word, replacing (word, word), forgetting (verse), and replacing (verse, verse).
+* Harakat and Tajweed rules, which are covered by machine learning (ML). 
+* forgetting a word, replacing (word, word), forgetting (verse), and replacing (verse, verse).
 
 ## Text coloring :
 * Harakat (pronunciation) mistakes: Red color.
