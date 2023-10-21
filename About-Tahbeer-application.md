@@ -27,7 +27,7 @@ In this infographic, we highlight the key features of Tahbeer, a powerful softwa
 
 * **Enhancing Qur'an Recitation and Learning Experience:** Tahbeer aims to enhance your overall experience of reciting and learning the Holy Qur'an by providing valuable support and guidance.
 
-By these features, Tahbeer becomes a valuable tool that supports you in reciting and learning the Holy Qur'an accurately. It empowers you to deepen your connection with the Qur'an while complementing your traditional learning journey.
+With these features, Tahbeer becomes a valuable tool that supports you in reciting and learning the Holy Qur'an accurately. It empowers you to deepen your connection with the Qur'an while complementing your traditional learning journey.
 
 ## Example
  <img src="https://github.com/GhalaMansour/Group9/blob/main/video%20icon.png"  width="40" height="35"> **_Take a moment to watch the video, which explains what the Tahbeer app is, highlights its capabilities, and demonstrates the importance of reading the Qur'an._**
