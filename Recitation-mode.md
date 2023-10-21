@@ -2,7 +2,7 @@
 This app assists you in learning and practicing the recitation of the Quran. It enables you to begin reading the Quran and tracks your recitation to assess its accuracy.
 
 ## Prerequisites
-To get started, choose the **" تلاوة "** mode and select from seven different Qiraat styles, then the Surah name
+To get started, choose the " <img src= "https://github.com/GhalaMansour/Group9/blob/main/%D8%B2%D8%B1%20%D8%A7%D9%84%D8%AA%D9%84%D8%A7%D9%88%D8%A9.jpg" > " option and select from seven different Qiraat styles, then the Surah name
 
 ## Steps
 1. To begin reciting and recording your voice, simply **tap on the microphone icon**. 
