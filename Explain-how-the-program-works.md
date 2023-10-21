@@ -46,5 +46,4 @@ This flowchart represents the steps for handling errors. Here's an explanation o
 Understanding the activity diagram is crucial for developers working on the Tahbeer software. It provides a visual representation of the workflow, including input checking, voice analysis and processing, and error handling. By following the explanations, code examples, and best practices mentioned on this page, developers can effectively contribute to the development of the Tahbeer software.
 ***
 
- **Page 6**
 ### [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
