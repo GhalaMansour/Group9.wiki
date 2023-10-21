@@ -28,8 +28,5 @@ style="width:50%;">
    </a>
 </div>
 
-
 ***
-
-
 ### [Back](https://github.com/GhalaMansour/Group9/wiki/Getting-started-with-Tahbeer-application)
