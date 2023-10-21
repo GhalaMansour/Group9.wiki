@@ -17,7 +17,7 @@ Open the Quranic Tahbeer App
 * In [Recitation mode](https://github.com/GhalaMansour/group/wiki/Recitation-mode), The name of the Surah and its verses are displayed on the screen.
 
 ## Example
-You want to recite Surah Al-Ikhlas:
+**_If You want to recite Surah Al-Ikhlas:_**
 
 <div>
 <img src="https://github.com/GhalaMansour/group/blob/main/infographic%20for%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AE%D9%84%D8%A7%D8%B5.png" width="320" height="600"/>
