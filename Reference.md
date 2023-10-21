@@ -47,5 +47,6 @@ You can refer to this section [_Error codes_](https://github.com/GhalaMansour/gr
 |<img src="https://github.com/GhalaMansour/group/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-18%20032256.png" width="80%"/>|The program logo features an image of the Qur'an along with the Qur'anic verse "وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا" (Surah Al-Muzzammil, Verse 4). The logo represents the importance of reciting the Qur'an with proper recitation and emphasizes the significance of the verse's message.|
  
 ***
-**Page 4**
+<div align="right">Page 4</div>
+
 ### [Back](https://github.com/GhalaMansour/group/wiki/Tahbeer)
