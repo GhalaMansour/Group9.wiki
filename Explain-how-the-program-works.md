@@ -39,7 +39,7 @@ This flowchart represents the steps for analyzing and processing user voice inpu
 This flowchart represents the steps for handling errors. Here's an explanation of each step:
 1. **Find an error:** This step signifies that an error has been identified or encountered during a task or operation.
 1. **Do not find errors:** If no errors are found, the process continues without addressing any issues.
-1. **Show marked errors location and explanation:** If an error is detected, this step provides details about the error's location and an explanation of what went wrong.
+1. **Show marked error location and explanation:** If an error is detected, this step provides details about the error's location and an explanation of what went wrong.
 1. **End the process:** This step concludes the process, whether errors are found or not.
 ***
 ## Conclusion:
