@@ -5,6 +5,9 @@ The Tahbeer is a software application designed to enhance the accuracy of Qur'an
 ## Detailed Overview 
 The Tahbeer is an application that assists users in reciting and learning the Holy Qur'an correctly, free of errors, whether in Harakat and Tajweed rules or even in the loss or replacement of words. It utilizes a machine learning approach and natural language processing (NLP) techniques to provide reliable recitation and learning assistance. The application offers the following features:
 
+<img src="https://github.com/GhalaMansour/Group9/blob/main/features%20infographic.png"  width="250" height="450">
+
+
 * Recitation and Learning Assistance: Users can use the application to improve their Qur'an recitation and learning experience.
 * Qira'at and Learning Options: Users have the flexibility to choose different recitation styles (Qira'at) and types of learning, such as recitation or memorization.
 * Surah and Verse Index: The application provides an interface with an index of Surahs and verses of the Holy Qur'an for easy navigation.
