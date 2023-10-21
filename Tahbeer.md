@@ -6,7 +6,7 @@ Explore the following sections to make the most of Tahbeer:
 * ## [About Tahbeer](https://github.com/GhalaMansour/Group9/wiki/About-Tahbeer-application ):
     Learn more about our app, its mission, and how it can benefit your Quranic studies.
 
-* ## [Getting Started with Tahbeer app](https://github.com/GhalaMansour/group/wiki/Getting-started-with-Tahbeer-App):
+* ## [Getting Started with Tahbeer app](https://github.com/GhalaMansour/Group9/wiki/Getting-started-with-Tahbeer-application):
     If you're new to Tahbeer, this section provides step-by-step instructions to help you set up the app and get started on your recitation and memorization journey.
 
 * ## [Explain how the program works](https://github.com/GhalaMansour/group/wiki/Explain-how-the-program-works):
