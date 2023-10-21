@@ -6,4 +6,9 @@
  Messages | Description
 --- | --- | 
 " Re-read message" | You do not enter any sound. To resolve this issue, please retry and ensure that your microphone is enabled.
+
+
+
+***
+ **Page 8**
 ### [Back](https://github.com/GhalaMansour/Group9/wiki/Reference)
