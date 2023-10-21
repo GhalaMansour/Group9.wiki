@@ -5,7 +5,7 @@ Whether you are a beginner or an advanced memorizer, the Tahbeer Quranic App is 
 To get started, choose the " <img src= "https://github.com/GhalaMansour/Group9/blob/main/%D8%B2%D8%B1%20%D8%A7%D9%84%D8%AD%D9%81%D8%B8.jpg" > " option and select from seven different Qiraat styles, then the Surah name
 
 ## Steps
-1. To begin reciting and recording your voice, simply tap on the microphone icon.
+1. To begin reciting and recording your voice, simply **tap on the microphone icon**.
 2. After your recitation, the verses appear.
 * If the verse is recited correctly, it is colored green.
 * If there is an error in the recitation, the mistake is highlighted in different colors based on the type of mistake:
