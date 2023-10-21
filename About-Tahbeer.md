@@ -14,7 +14,7 @@ The Tahbeer Project is an application that assists users in reciting and learnin
 Overall, the application serves as a valuable tool to support users in reciting and learning the Holy Qur'an accurately, but it should be complemented with traditional learning methods and guidance from knowledgeable individuals.
 
 ## Example
-Watch this video to get a visual demonstration of the app's features. 
+ <img src="https://github.com/GhalaMansour/Group9/blob/main/%D9%84%D9%82%D8%B7%D8%A9%20%D8%B4%D8%A7%D8%B4%D8%A9%202023-10-21%20093823.png"  width="30" height="25"> **_Watch this video to get a visual demonstration of the app's features._**
 
 </div>
 <div align="left">
